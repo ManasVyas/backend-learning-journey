@@ -1,0 +1,23 @@
+[
+  {
+    "id": "66c7eabd-4041-4ee9-92e2-ba197ac7f4e3",
+    "title": "First Task updated",
+    "description": "This is the task description",
+    "status": "in-progress",
+    "createdAt": "01/09/2026"
+  },
+  {
+    "id": "5b32da73-4f0a-468d-a3ef-ca02e122e9d9",
+    "title": "Second Task",
+    "description": "This is second task's description",
+    "status": "in_progress",
+    "createdAt": "25/04/2025"
+  },
+  {
+    "id": "f1888a6e-d8bf-44b5-a3a9-dd2029a1276b",
+    "title": "Third Task",
+    "description": "",
+    "status": "done",
+    "createdAt": "14/11/2024"
+  }
+]
